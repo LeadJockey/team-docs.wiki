@@ -1,4 +1,4 @@
-(린 스타트업/ 린 캔버스 참조 > )[https://www.slideshare.net/MatthewLee/case-study-51449865?qid=080e575b-1608-4bbf-903d-b9abe3ed4982&v=&b=&from_search=1]
+[린 스타트업/ 린 캔버스 참조 > ](https://www.slideshare.net/MatthewLee/case-study-51449865?qid=080e575b-1608-4bbf-903d-b9abe3ed4982&v=&b=&from_search=1)
 
 문제
 * 문서 양식이 통일되어 있지 않다
